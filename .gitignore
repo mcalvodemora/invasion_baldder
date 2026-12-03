@@ -5,3 +5,6 @@ __pycache__/
 *.pyc
 *.err
 *.out
+.vscode/
+.DS_Store
+src/original_carmen/
